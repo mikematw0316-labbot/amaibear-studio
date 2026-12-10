@@ -1,0 +1,17 @@
+:root{--bg:#faf6ef;--ink:#2b2420;--muted:#7a6e64;--accent:#b4462f;--line:#e6dccd}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1917;--ink:#ece6dd;--muted:#a89c90;--accent:#e07a5f;--line:#3a332e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans TC","Hiragino Sans","PingFang TC",system-ui,sans-serif}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px max(16px,calc(50% - 360px));border-bottom:1px solid var(--line)}
+.brand{font-weight:700;color:var(--ink);text-decoration:none;letter-spacing:.02em}
+.lang a{color:var(--muted);text-decoration:none;margin-left:14px;font-size:14px}
+.lang a:hover{color:var(--accent)}
+main{max-width:720px;margin:0 auto;padding:8px 16px 48px}
+section{padding:32px 0;border-bottom:1px solid var(--line)}
+section:last-child{border-bottom:0}
+h1{font-size:28px;line-height:1.3;margin:0 0 8px}
+h2{font-size:18px;margin:28px 0 6px}
+.meta,.lead{color:var(--muted);margin:0 0 8px}
+a{color:var(--accent)}
+.btn{display:inline-block;margin-top:8px;padding:8px 18px;border:1px solid var(--accent);border-radius:999px;text-decoration:none}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 16px 40px}
